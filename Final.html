@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Aiddy ❤️</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+/* ===============================
+   BASIC STYLING
+=================================*/
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background: linear-gradient(135deg,#ffd6e8,#ffeaf5,#fce1ff);
+  color:#5a2a4d;
+  overflow-x:hidden;
+}
+
+/* ===============================
+   FLOATING HEARTS BACKGROUND
+=================================*/
+.hearts{
+  position:fixed;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  overflow:hidden;
+  z-index:-1;
+}
+
+.heart{
+  position:absolute;
+  width:20px;
+  height:20px;
+  background:rgba(255,255,255,0.6);
+  transform:rotate(45deg);
+  animation: float 10s infinite ease-in;
+}
+
+.heart::before,
+.heart::after{
+  content:"";
+  position:absolute;
+  width:20px;
+  height:20px;
+  background:rgba(255,255,255,0.6);
+  border-radius:50%;
+}
+
+.heart::before{
+  top:-10px;
+  left:0;
+}
+
+.heart::after{
+  left:-10px;
+  top:0;
+}
+
+@keyframes float{
+  0%{
+    transform:translateY(100vh) rotate(45deg);
+    opacity:0;
+  }
+  50%{
+    opacity:1;
+  }
+  100%{
+    transform:translateY(-10vh) rotate(45deg);
+    opacity:0;
+  }
+}
+
+/* ===============================
+   SECTIONS
+=================================*/
+section{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:40px 20px;
+  text-align:center;
+  opacity:0;
+  transform:translateY(40px);
+  transition:all 1s ease;
+}
+
+section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+h1{
+  font-family:'Parisienne', cursive;
+  font-size:3rem;
+  margin-bottom:20px;
+}
+
+.message{
+  max-width:600px;
+  line-height:1.8;
+  font-size:1.1rem;
+}
+
+/* ===============================
+   PHOTO FRAME
+=================================*/
+.photo-frame{
+  margin-top:30px;
+  padding:10px;
+  border-radius:20px;
+  background:linear-gradient(135deg,#ff9acb,#ffcce6);
+  box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.photo-frame img{
+  width:100%;
+  max-width:300px;
+  border-radius:15px;
+}
+
+/* ===============================
+   BUTTON
+=================================*/
+button{
+  margin-top:30px;
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  background:#ff6fa5;
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ff4d8d;
+  transform:scale(1.05);
+}
+
+/* Surprise Message */
+.surprise{
+  margin-top:20px;
+  max-width:500px;
+  display:none;
+  font-size:1.1rem;
+  animation:fadeIn 1.5s forwards;
+}
+
+.surprise img{
+  width:100%;
+  max-width:300px;
+  margin-top:90px;
+  border-radius:15px;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+/* Music Button */
+.music-btn{
+  position:fixed;
+  bottom:50px;
+  right:50px;
+  background:#ff6fa5;
+  color:white;
+  border:none;
+  border-radius:50%;
+  width:50px;
+  height:50px;
+  font-size:1.2rem;
+  cursor:pointer;
+}
+
+/* Footer */
+footer{
+  padding:20px;
+  font-family:'Parisienne', cursive;
+  font-size:2rem;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts"></div>
+
+<!-- Background Music -->
+<audio id="bg-music" loop>
+  <source src="Happybirthday.mp3" type="audio/mp3">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🥁</button>
+
+<!-- SECTION 1 -->
+<section>
+  <h1>Happy Birthday, My Aiddy ❤️</h1>
+
+  <!-- Photo1.jpg after heading -->
+  <div class="photo-frame">
+    <img src="Photo1.jpg" alt="Birthday Photo">
+</div>
+
+  <p class="message">
+    Today is not just another day… it’s the day the world was blessed with you,Yeah yeah "The handsome and charming guy".
+    You are my chaos in peace (yeah you read that right), my warmth in cold days, and my soft place to land.
+    Loving you feels like home (obviously as a bestieee).  
+    I am endlessly grateful for your heart, your smile (which you have not shown me, CLEARLY yet. And  your soul.
+    May this year bring you the happiness you give me every single day.
+  </p>
+</section>
+
+<!-- SECTION 2 (Our Photo) -->
+<section>
+  <h1>will you be my bestfriend forever?</h1>
+  <!-- Us.jpg -->
+  <div class="photo-frame">
+    <img src="Us.jpg" alt="Our Photo">
+  </div>
+  </section>
+  <section>
+  <h1>I want you to remember that...</h1>
+  <!-- 2.jpg -->
+  <div class="photo-frame">
+    <img src="2.jpg" alt="Dear bestie I..">
+  </div>
+
+
+  <p class="message">
+    Every moment with you feels like magic.❤️
+  </p>
+</section>
+
+<!-- SECTION 3 (Surprise) -->
+<section>
+  <h1>A Little Surprise For You</h1>
+  <button onclick="showSurprise()">Click for a Surprise 💌</button>
+
+  <div class="surprise" id="surpriseText">
+    <!-- Pic2.jpg shown here -->
+    <div class="photo-frame">
+      <img src="Pic2.jpg" alt="Surprise Photo">
+    </div>
+    <section>
+    <p>
+     Happy Birthday! 🎉
+    I hope today brings you little surprises,
+smiles that sneak up on you,
+and laughter that makes your cheeks hurt in the best way.
+I hope someone makes your favorite snack appear magically,
+I hope the world decides to surprise you gently,
+and that you feel a little extra lightness in your step today.
+I’ve always found myself thinking of you,
+even from far away.
+Even in quiet moments,
+even when things feel uncertain,
+there’s a thought of you that lingers softly in my mind.
+like a song you hum without realizing,
+or a scent that reminds you of home.
+I know your mind carries a lot of questions..
+about compatibility, distance, timing.
+I know the “what ifs” sometimes feel louder than the “now,”
+and it can make it hard to simply be.
+And I understand. Trulyyyy.
+I understand the need for certainty,
+the hesitation that comes before commitment.
+I don’t want anything built on doubt,
+or a connection that survives only when fear allows it.
+I don’t want to shrink myself to fit someone else’s “maybe.”
+So i will never ask you to decide,
+or to step into something you’re not ready for.
+The only gift I can give you today
+is by stepping back,
+letting space exist while keeping the care I have
+for you quietly close,
+even if it’s unseen.
+be safe Aiddy, you will find things that are truly meant for you, things that won't make you feel uncertain.
+    </p>
+  </div>
+</section>
+
+<!-- FINAL SECTION -->
+<section>
+    <!-- catus.jpg -->
+  <div class="photo-frame">
+    <img src="catus.jpg" alt="Our Photo">
+  <footer>
+    Forever Your bestie<br>
+    — Lilah
+  </footer>
+</section>
+
+<script>
+/* ===============================
+   Generate Floating Hearts
+=================================*/
+const heartsContainer = document.querySelector('.hearts');
+
+for(let i=0; i<25; i++){
+  let heart = document.createElement('div');
+  heart.classList.add('heart');
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (Math.random()*5 + 5) + "s";
+  heart.style.opacity = Math.random();
+  heartsContainer.appendChild(heart);
+}
+
+/* ===============================
+   Scroll Fade In
+=================================*/
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+  sections.forEach(sec => {
+    const rect = sec.getBoundingClientRect();
+    if(rect.top < window.innerHeight - 100){
+      sec.classList.add("show");
+    }
+  });
+});
+
+/* ===============================
+   Surprise Button
+=================================*/
+function showSurprise(){
+  document.getElementById("surpriseText").style.display = "block";
+}
+
+/* ===============================
+   Music Toggle (mobile friendly)
+=================================*/
+function toggleMusic(){
+  const music = document.getElementById("bg-music");
+  music.load();
+  if(music.paused){
+    music.play().catch(err=>{
+      alert("Tap the button again to play the song 💖");
+    });
+  } else{
+    music.pause();
+  }
+}
+
+/* Optional: first tap anywhere starts music */
+document.body.addEventListener('click', function startMusic(){
+  const music = document.getElementById("bg-music");
+  music.play().catch(()=>{});
+  document.body.removeEventListener('click', startMusic);
+});
+</script>
+
+</body>
+</html>
